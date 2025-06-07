@@ -16,7 +16,7 @@ module Falcon
     # Common ones are `templates`, `generators`, or `middleware`, for example.
     config.autoload_lib(ignore: %w[assets tasks])
 
-    config.middleware.use(OpenapiFirst::Middlewares::RequestValidation, spec: "docs/openapi.yaml")
+    # config.middleware.use(OpenapiFirst::Middlewares::RequestValidation, spec: "docs/openapi.yaml")
 
     # Configuration for the application, engines, and railties goes here.
     #
